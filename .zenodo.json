@@ -1,0 +1,26 @@
+{
+  "title": "Easy categories for the quantum mathematician",
+  "description": "<p>Preprint (60 pages, PDF and LaTeX source).</p><p>We give a complete proof of the classification of categories of two-colored partitions and of the corresponding families of easy quantum groups between the symmetric group and the free unitary group. We trace the history of the classification through 22 papers and 2 thesis chapters.</p><p>When all blocks have size at most 2, walks on the integer line give 12 continuous series. The allowed crossing distances determine the commutation relations in the associated graph products.</p><p>A block of size at least 3 forces the alternating 4-block. In this monomial case we use walks on the Cayley tree of a free group. Stabilizers, a normal subgroup and a lower set of optional crossing types parametrize the categories without repetitions. We give the corresponding matrix relations and recover the orthogonal, classical and free classifications.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Universit\u00e9",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "Chat 6.3"
+    }
+  ],
+  "keywords": [
+    "easy quantum groups",
+    "categories of partitions",
+    "two-colored partitions",
+    "monoidal categories",
+    "Tannaka-Krein duality",
+    "noncrossing partitions",
+    "crossing distances",
+    "graph products"
+  ]
+}
